@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Numero — Numerology Insights</title>
+<meta name="description" content="Discover your Driver, Life Path, Destiny, Soul Urge and other numerology numbers with Numero." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">✦</span>
+        <span class="logo-text">
+          <strong>NUMERO</strong>
+          <em>Numerology Insights</em>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#about">About</a>
+        <a href="#how">How It Works</a>
+        <a href="#calculator" class="btn btn-glow btn-sm">Calculate Now</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill">✦ Ancient Wisdom · Modern Design</span>
+        <h1>Discover the Numbers That Shape Your Life</h1>
+        <p>Explore your numerology profile through your name and birth date.</p>
+        <div class="cta-row">
+          <a href="#calculator" class="btn btn-primary">Calculate My Numbers</a>
+          <a href="#how" class="btn btn-ghost">Learn How It Works</a>
+        </div>
+        <p class="trust">Personal • Simple • Instant</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="wheel">
+          <div class="wheel-core">✦</div>
+          <!-- 9 nums positioned via JS/CSS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="section" id="calculator">
+    <div class="container">
+      <div class="glass card-lg">
+        <h2>Your Numerology Profile</h2>
+        <p class="muted">Enter your details to reveal your core numerology numbers.</p>
+
+        <form id="numForm" class="form-grid" novalidate>
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" autocomplete="name" />
+            <small class="err" id="errName"></small>
+          </div>
+          <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" />
+            <small class="err" id="errDob"></small>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Reveal My Numbers</button>
+            <button type="button" class="btn btn-ghost" id="resetBtn">Reset</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="section results hidden" id="results" aria-live="polite">
+    <div class="container">
+      <div class="results-head">
+        <h2>Your Numerology Blueprint</h2>
+        <p class="muted"><span id="resName"></span> · <span id="resDob"></span></p>
+      </div>
+
+      <div class="grid-cards" id="cardsGrid"></div>
+
+      <div class="glass summary">
+        <h3>Your Numerology Summary</h3>
+        <p id="summaryText"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container two-col">
+      <div>
+        <h2>What is Numerology?</h2>
+        <p class="muted">
+          Numerology is a traditional interpretive practice that associates symbolic
+          meanings with numbers derived from a person's name and birth date. It has
+          been explored across many cultures for centuries as a lens for
+          self-reflection.
+        </p>
+        <p class="muted">
+          Numero is designed for personal exploration and entertainment. It is not a
+          scientifically validated system, and its insights are meant as a mirror for
+          contemplation — not a prescription.
+        </p>
+      </div>
+      <div class="glass mini-illus">
+        <div class="orb"></div>
+        <div class="orb orb-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="container">
+      <h2 class="center">How It Works</h2>
+      <div class="steps">
+        <div class="glass step">
+          <span class="step-num">01</span>
+          <h3>Enter Your Details</h3>
+          <p class="muted">Provide your full name and date of birth.</p>
+        </div>
+        <div class="glass step">
+          <span class="step-num">02</span>
+          <h3>Calculate Your Numbers</h3>
+          <p class="muted">We compute your core numerology profile instantly.</p>
+        </div>
+        <div class="glass step">
+          <span class="step-num">03</span>
+          <h3>Explore Your Profile</h3>
+          <p class="muted">Read meanings, strengths and lessons for each number.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="home" class="logo">
+          <span class="logo-mark">✦</span>
+          <span class="logo-text"><strong>NUMERO</strong></span>
+        </a>
+        <p class="muted">Explore the meaning behind your numbers.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#home">Home</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#about">About</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#>Disclaimer"> Disclaimer</a>
+      </div>
+    </div>
+    <p class="copy">© Build by Arpita 2026 | Numerologist </p>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card glass" role="document">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <span class="modal-eyebrow" id="modalEyebrow"></span>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-number" id="modalNumber"></div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
