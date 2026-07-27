@@ -276,18 +276,6 @@ screenshots/
 └── results.png
 ```
 
----
-
-## 🌐 Live Demo
-
-**Live Website:**
-`https://YOUR-USERNAME.github.io/numero-numerology/`
-
-**GitHub Repository:**
-`https://github.com/YOUR-USERNAME/numero-numerology`
-
----
-
 ## 👩‍💻 Author
 
 ### Arpita Das
