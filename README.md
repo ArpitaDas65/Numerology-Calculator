@@ -1,4 +1,3 @@
-# Numerology-Calculator
 
 # ✦ NUMERO — Numerology Insights
 
@@ -275,6 +274,8 @@ screenshots/
 ├── calculator.png
 └── results.png
 ```
+
+## Live Demo:https://numerologycalculator30.netlify.app/
 
 ## 👩‍💻 Author
 
